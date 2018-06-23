@@ -6,11 +6,11 @@
 
 http://files.minecraftforge.net/ に行き、Download Recommended の Mdk をクリックする
 
-![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_22_31.png)
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_22_31.png" width=900>
 
 広告が表示されるので、右上に SKIP ボタンが表示されるまで待つ。SKIP ボタンが表示されたらクリックする。
 
-![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_34_40.png)
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_34_40.png" width=900>
 
 SKIP ボタンをクリックするとダウンロードが始まるのでその画面は閉じてよい。
 
@@ -27,7 +27,7 @@ Terminal の開き方がわからないときは [Terminal （ターミナル）
 
 ### 2-2. ForgeModProject1 ディレクトリを作る
 
-Home 直下に ForgeModProject1 ディレクトリを作成する。（ディレクトリが何かわからないときは [Directory（ディレクトリ）](https://github.com/yanzm/KtMcMod/wiki/Directory-%EF%BC%88%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%EF%BC%89) を読むこと）
+Home 直下に ForgeModProject1 ディレクトリを作成する。（ディレクトリが何かわからないときは [Directory（ディレクトリ）](https://github.com/yanzm/KtMcMod/wiki/Directory-%EF%BC%88%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%EF%BC%89) を読むこと。また、以下で出てくるコマンドついても書いてあるので読むこと。）
 
 Terminal で以下のコマンドを入力して Enter を押す。（以後コマンドが出てきたときは入力して Enter を押すということ）
 
@@ -35,30 +35,40 @@ Terminal で以下のコマンドを入力して Enter を押す。（以後コ�
 $ mkdir ~/ForgeModProject1
 ```
 
-何も出力されなければ OK （コマンドが間違っていたりしたらエラーが出力される）
+何も出力されなければ OK。（コマンドが間違っていたりしたらエラーが出力される）
 
-mkdir はディレクトリを作るコマンド（mkdir = make directory）
+ForgeModProject1 ディレクトリができているか確認するには
+
+```sh
+$ ls ~/
+```
+
+で ForgeModProject1 が表示されていれば OK。
 
 
 ### 2-3. ダウンロードした Mdk を ForgeModProject1 に展開する
 
-（[version] 部分はダウンロードしたバージョンによって異なる）
+cd コマンドで ForgeModProject1 ディレクトリに移動する。
 
 ```sh
 $ cd ~/ForgeModProject1
+```
+
+unzip コマンドで zip ファイルを展開する。
+
+（[version] 部分はダウンロードしたバージョンによって異なる）
+
+```sh
 $ unzip ~/Downloads/forge-[version]-mdk.zip
 ```
 
-cd はディレクトリを移動するコマンド（cd = change directory）
-
-unzip は .zip ファイルを展開するコマンド
-
-ダウンロードするファイルはサイズを小さくするために圧縮されている。zip で圧縮されているファイルは .zip という拡張子になっている。
+unzip は .zip ファイルを展開するコマンド。ダウンロードするファイルはサイズを小さくするために圧縮されている。zip で圧縮されているファイルは .zip という拡張子になっている。
 
 
-### 2-3. 展開されたファイルを確認する
+### 2-4. 展開されたファイルを確認する
 
-（~/ForgeModProject1 で）
+（~/ForgeModProject1 に移動している前提）
+
 ls コマンドを実行して
 
 * build.gradle
@@ -86,51 +96,64 @@ gradlew.bat
 src
 ```
 
-ls は今いるディレクトリ内のファイルの一覧を表示するコマンド（ls = list）
 
+## 3. IntelliJ IDEA で開発できるようにする
 
-## 3. サンプルの mod を build（ビルド）する
+（IntelliJ IDEA をまだインストールしていない場合は [IntelliJ IDEA](https://github.com/yanzm/KtMcMod/wiki/IntelliJ-IDEA) を読んでインストールする。）
 
-#### 5-1. 以下のコマンドを実行して mod の jar（ジャー）ファイルをビルドする
+<img width="123" alt="screen shot 2018-06-09 at 16 36 07" src="https://user-images.githubusercontent.com/455504/41189071-3c6779c0-6c03-11e8-8595-ded7de29349b.png">
 
-```
-$ ./gradlew build
-```
+IntelliJ IDEA を開き、Import Project をクリックする。
 
-（build は作るという意味）
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_20_16_08.png" width=500>
 
-作成に成功すると `[archivesBaseName]-[version].jar` 形式のファイルが build/libs/ にできる
+ForgeModProject1 を選択し、Open をクリックする。
 
-#### 5-2. 作られた jar ファイルを確認する
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_20_26_24.png" width=600>
 
-```
-$ ls build/libs/
-```
+Gradle を選択して Next をクリックする。
 
-.jar ファイルがあれば OK
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_20_26_56.png" width=600>
 
-作った jar ファイルを minecraft で使うには forge の mods/ ディレクトリにコピーする
+Finish をクリックする。
 
-```
-$ cp build/libs/modid-1.0.jar ~/Desktop/forge1.12/mods/
-```
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_20_27_06.png" width=600>
 
+Build: Sync が終わるまで待つ。
 
-### 6. サンプルの mod をテスト実行する
+左下のボタンで Tool Window を表示し、Terminal クリックする。（Terminal がないときは 「[IntelliJ IDEA に Terminal Plugin を入れる](https://github.com/yanzm/KtMcMod/wiki/Terminal-%EF%BC%88%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%EF%BC%89#intellij-idea-%E3%81%AB-terminal-plugin-%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B) 」を読んで Plugin を入れる）
 
-次のコマンドを実行する
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_33_28.png" width=300>
 
-```
-./gradlew runClient
+Terminal で以下のコマンドを実行する。終了するまでしばらくかかるので待つ。終了したときに BUILD SUCCESSFUL と表示されていれば OK。
+
+```sh
+$ ./gradlew setupDecompWorkspace
 ```
 
-Minecraft が起動して、ターミナルに
+次に以下のコマンドを実行する。終了するまでしばらくかかるので待つ。終了したときに BUILD SUCCESSFUL と表示されていれば OK。
 
+```sh
+$ ./gradlew genIntellijRuns
 ```
-[main/INFO]: DIRT BLOCK >> minecraft:dirt
-```
 
-が出力されていれば OK
+右上の Gradle をクリックして Gradle projects Window を開き、左上の水色矢印の Refresh アイコンをクリックする。
 
-終了するときはターミナルで Ctrl + c （control キーを押しながら c キーを押す）
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_39_21.png" width=400>
+
+右上の Run/Debug Configurations に Minecraft Client を選択する。
+
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_46_38.png" width=400>
+
+実行ボタンをクリックする。
+
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_50_28.png" width=400>
+
+Minecraft が起動し、Mods に Example Mod があれば OK。
+
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen%20Shot%202018-06-23%20at%2023.51.31.png" width=600>
+
+
+
+
 
