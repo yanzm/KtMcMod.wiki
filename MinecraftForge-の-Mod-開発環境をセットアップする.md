@@ -12,6 +12,8 @@ http://files.minecraftforge.net/ に行き、Download Recommended の Mdk をク
 
 ![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_34_40.png)
 
+SKIP ボタンをクリックするとダウンロードが始まるのでその画面は閉じてよい。
+
 forge-[version]-mdk.zip （[version] 部分はダウンロードしたバージョンによって異なる）のダウンロードが終わるまで待つ。
 
 
@@ -23,100 +25,70 @@ forge-[version]-mdk.zip （[version] 部分はダウンロードしたバージ�
 
 Terminal の開き方がわからないときは [Terminal （ターミナル）](https://github.com/yanzm/KtMcMod/wiki/Terminal-%EF%BC%88%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%EF%BC%89) を読むこと。
 
-### 2-2. ForgeModProjects ディレクトリを作る
+### 2-2. ForgeModProject1 ディレクトリを作る
 
-Home 直下に ForgeModProjects ディレクトリを作成する。（ディレクトリが何かわからないときは [Directory（ディレクトリ）](https://github.com/yanzm/KtMcMod/wiki/Directory-%EF%BC%88%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%EF%BC%89) を読むこと）
+Home 直下に ForgeModProject1 ディレクトリを作成する。（ディレクトリが何かわからないときは [Directory（ディレクトリ）](https://github.com/yanzm/KtMcMod/wiki/Directory-%EF%BC%88%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%EF%BC%89) を読むこと）
 
 Terminal で以下のコマンドを入力して Enter を押す。（以後コマンドが出てきたときは入力して Enter を押すということ）
 
 ```sh
-$ mkdir ~/ForgeModProjects
-```
-
-### 2-3. ダウンロードした Mdk を ForgeModProjects に展開する
-
-（[version] 部分はダウンロードしたバージョンによって異なる）
-
-```sh
-$ cd ~/ForgeModProjects
-$ unzip ~/Downloads/forge-[version]-mdk.zip
-```
-
-
-Terminal で以下のコマンドを入力して enter
-
-```sh
-$ mkdir ~/Desktop/my_forge
+$ mkdir ~/ForgeModProject1
 ```
 
 何も出力されなければ OK （コマンドが間違っていたりしたらエラーが出力される）
 
 mkdir はディレクトリを作るコマンド（mkdir = make directory, directory = ディレクトリ）
 
-#### 2-3. ~/Desktop/my_forge/ に移動する
+### 2-3. ダウンロードした Mdk を ForgeModProject1 に展開する
 
-以下のコマンドを実行する（コマンドを入力して enter を押すこと）
+（[version] 部分はダウンロードしたバージョンによって異なる）
 
 ```sh
-$ cd ~/Desktop/my_forge/
+$ cd ~/ForgeModProject1
+$ unzip ~/Downloads/forge-[version]-mdk.zip
 ```
 
 cd はディレクトリを移動するコマンド（cd = change directory）
 
-#### 2-4. ダウンロードしたファイルコピーする
-
-```sh
-$ cp ~/Downloads/forge-1.12.2-14.23.4.2705-mdk.zip .
-```
-
-forge と -mdk.zip の間の数字はダウンロードしたバージョンによって変わるので、上の数字と同じでなくても大丈夫
-
-最後の . は今いる場所（~/Desktop/my_forge/）を表す
-
-cp はファイルをコピーするコマンド（cp = copy）
-```
-cp [コピー元のファイル] [コピー先のディレクトリ]
-```
-
-### 3. ダウンロードしたファイルを解凍する
-
-#### 3-1.  ダウンロードしたファイルがあることを確認する
-
-ls して出力の中に forge-1.12.2-14.23.4.2705-mdk.zip があれば OK
-
-```
-$ ls
-```
-
-ls は今いるところのファイルやディレクトリの一覧を表示するコマンド（ls = list）
-
-
-#### 3-2. ダウンロードしたファイルを解凍する
-
-```
-$ unzip forge-1.12.2-14.23.4.2705-mdk.zip
-```
-
 unzip は .zip ファイルを解凍するコマンド
 
-ダウンロードするファイルはサイズを小さくするために圧縮されている
-zip で圧縮されているファイルは .zip という拡張子になっている
+ダウンロードするファイルはサイズを小さくするために圧縮されている。zip で圧縮されているファイルは .zip という拡張子になっている。
 
-### 4. mdk の中身を確認する
 
-ls で以下のファイルがあることを確認する
+### 2-3. 展開されたファイルを確認する
 
-```
-$ ls
-```
+（~/ForgeModProject1 で）
+ls コマンドを実行して
 
 * build.gradle
 * gradlew.bat
 * gradlew
 * gradle
 
+が表示されていれば OK。
 
-### 5. サンプルの mod を build（ビルド）する
+```sh
+$ ls
+CREDITS-fml.txt
+LICENSE-new.txt
+MinecraftForge-Credits.txt
+Paulscode IBXM Library License.txt
+Paulscode SoundSystem CodecIBXM License.txt
+README.txt
+build.gradle
+eclipse
+forge-1.12.2-14.23.4.2705-changelog.txt
+gradle
+gradle.properties
+gradlew
+gradlew.bat
+src
+```
+
+ls は今いるディレクトリ内のファイルの一覧を表示するコマンド（ls = list）
+
+
+## 3. サンプルの mod を build（ビルド）する
 
 #### 5-1. 以下のコマンドを実行して mod の jar（ジャー）ファイルをビルドする
 
