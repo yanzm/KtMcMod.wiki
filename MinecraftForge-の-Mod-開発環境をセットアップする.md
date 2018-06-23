@@ -1,14 +1,16 @@
 [MinecraftForge とは](https://github.com/yanzm/KtMcMod/wiki/MinecraftForge#minecraftforge-%E3%81%A8%E3%81%AF)
 
-（情報源は https://mcforge.readthedocs.io/en/latest/gettingstarted/ ）
+（情報元は https://mcforge.readthedocs.io/en/latest/gettingstarted/ ）
 
 ## 1. MinecraftForge の Mdk をダウンロードする
 
-http://files.minecraftforge.net/ に行く
+<a href="http://files.minecraftforge.net/" target="_blank">http://files.minecraftforge.net/</a> に行き、Download Recommended の Mdk をクリックする
 
+![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_22_31.png)
 
+広告が表示されるので、右上に SKIP ボタンが表示されるまで待つ。SKIP ボタンが表示されたらクリックする。
 
-から Download Recommended の Mdk をダウンロードする
+![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_34_40.png)
 
 
 
