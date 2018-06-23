@@ -37,7 +37,8 @@ $ mkdir ~/ForgeModProject1
 
 何も出力されなければ OK （コマンドが間違っていたりしたらエラーが出力される）
 
-mkdir はディレクトリを作るコマンド（mkdir = make directory, directory = ディレクトリ）
+mkdir はディレクトリを作るコマンド（mkdir = make directory）
+
 
 ### 2-3. ダウンロードした Mdk を ForgeModProject1 に展開する
 
