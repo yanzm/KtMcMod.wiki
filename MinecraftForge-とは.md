@@ -1,5 +1,3 @@
-## MinecraftForge とは
-
 （Forge の読み方はフォージ）
 
 
