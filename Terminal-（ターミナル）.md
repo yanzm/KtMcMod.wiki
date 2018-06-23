@@ -39,3 +39,9 @@ Terminal を開くと Dock にアイコンが出るので、そのアイコン�
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_17_56_33.png" width=400>
 
+
+## IntelliJ IDEA に Terminal Plugin を入れる
+
+Command + , で Preferences を開き、Plugins で terminal を検索し、チェックして OK をクリックする。
+
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_18_37.png" width=800>
