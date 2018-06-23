@@ -2,7 +2,7 @@ IntelliJ IDEA は JetBrains 社が開発している IDE （統合開発環境�
 
 ## IntelliJ IDEA Community Edition をダウンロードする
 
-IntelliJ IDEA Ultimate は有料だが、IntelliJ IDEA Community は無料で利用することができる。
+IntelliJ IDEA Ultimate Edition は有料だが、IntelliJ IDEA Community Edition は無料で利用することができる。
 
 https://www.jetbrains.com/idea/download/ に行き、Community の Download をクリックする。
 
