@@ -4,7 +4,7 @@
 
 ## 1. MinecraftForge の Mdk をダウンロードする
 
-<a href="http://files.minecraftforge.net/" target="_blank">http://files.minecraftforge.net/</a> に行き、Download Recommended の Mdk をクリックする
+http://files.minecraftforge.net/ に行き、Download Recommended の Mdk をクリックする
 
 ![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_22_31.png)
 
@@ -12,21 +12,36 @@
 
 ![](https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_15_34_40.png)
 
+forge-[version]-mdk.zip （[version] 部分はダウンロードしたバージョンによって異なる）のダウンロードが終わるまで待つ。
 
 
-### 1. http://files.minecraftforge.net/ から Download Recommended の Mdk をダウンロードする
+## 2. ダウンロード した Mdk を展開する
 
-ダウンロードしたファイルは ~/Downloads/ にある
-
-### 2. ダウンロードしたファイルを Desktop/my_forge/ にコピーする
-
-Desktop = デスクトップ
-
-#### 2-1. Terminal（ターミナル） を開く
+### 2-1. Terminal（ターミナル） を開く
 
 <img width="74" alt="screen shot 2018-06-09 at 13 30 38" src="https://user-images.githubusercontent.com/455504/41187682-03a68ed2-6bea-11e8-8fdd-8bab7de01936.png">
 
-#### 2-2. Desktop に my_forge ディレクトリを作る
+Terminal の開き方がわからないときは [Terminal （ターミナル）](https://github.com/yanzm/KtMcMod/wiki/Terminal-%EF%BC%88%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%EF%BC%89) を読むこと。
+
+### 2-2. ForgeModProjects ディレクトリを作る
+
+Home 直下に ForgeModProjects ディレクトリを作成する。（ディレクトリが何かわからないときは [Directory（ディレクトリ）](https://github.com/yanzm/KtMcMod/wiki/Directory-%EF%BC%88%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%EF%BC%89) を読むこと）
+
+Terminal で以下のコマンドを入力して Enter を押す。（以後コマンドが出てきたときは入力して Enter を押すということ）
+
+```sh
+$ mkdir ~/ForgeModProjects
+```
+
+### 2-3. ダウンロードした Mdk を ForgeModProjects に展開する
+
+（[version] 部分はダウンロードしたバージョンによって異なる）
+
+```sh
+$ cd ~/ForgeModProjects
+$ unzip ~/Downloads/forge-[version]-mdk.zip
+```
+
 
 Terminal で以下のコマンドを入力して enter
 
