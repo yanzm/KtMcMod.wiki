@@ -51,7 +51,7 @@ $ unzip ~/Downloads/forge-[version]-mdk.zip
 
 cd はディレクトリを移動するコマンド（cd = change directory）
 
-unzip は .zip ファイルを解凍するコマンド
+unzip は .zip ファイルを展開するコマンド
 
 ダウンロードするファイルはサイズを小さくするために圧縮されている。zip で圧縮されているファイルは .zip という拡張子になっている。
 
