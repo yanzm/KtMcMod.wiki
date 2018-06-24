@@ -143,7 +143,7 @@ $ ./gradlew genIntellijRuns
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_39_21.png" width=400>
 
-右上の Run/Debug Configurations に Minecraft Client を選択する。
+右上の Run/Debug Configurations に Minecraft Client をセットする。
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_46_38.png" width=400>
 
