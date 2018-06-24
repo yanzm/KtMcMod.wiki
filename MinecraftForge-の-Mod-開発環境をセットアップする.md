@@ -121,6 +121,8 @@ Finish をクリックする。
 
 Build: Sync が終わるまで待つ。
 
+<img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen%20Shot%202018-06-24%20at%209.14.28.png" width=400>
+
 左下のボタンで Tool Window を表示し、Terminal クリックする。（Terminal がないときは 「[IntelliJ IDEA に Terminal Plugin を入れる](https://github.com/yanzm/KtMcMod/wiki/Terminal-%EF%BC%88%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%EF%BC%89#intellij-idea-%E3%81%AB-terminal-plugin-%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B) 」を読んで Plugin を入れる）
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_33_28.png" width=300>
@@ -137,7 +139,7 @@ $ ./gradlew setupDecompWorkspace
 $ ./gradlew genIntellijRuns
 ```
 
-右上の Gradle をクリックして Gradle projects Window を開き、左上の水色矢印の Refresh アイコンをクリックする。
+右上の Gradle をクリックして Gradle projects Window を開き、左上の水色矢印の Refresh アイコンをクリックする。しばらく時間がかかるので、再び水色矢印アイコンが押せるようになるまで待つ。
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-23_at_23_39_21.png" width=400>
 
