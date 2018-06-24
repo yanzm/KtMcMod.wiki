@@ -21,7 +21,7 @@ Project Window でモードを Android にする。（Android アプリを作る
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-24_at_10_22_36.png" width=400>
 
-ExampleMod をダブルクリックして開く。ExampleMode は Java のファイルで class として定義されているため水色の丸に C と書かれたマークがついている（C は class の C）。
+ExampleMod をダブルクリックして開く。ExampleMod は Java のファイルで class として定義されているため水色の丸に C と書かれたマークがついている（C は class の C）。
 
 <img src="https://github.com/yanzm/KtMcMod/blob/master/images/Screen_Shot_2018-06-24_at_10_34_08.png" width=400>
 
